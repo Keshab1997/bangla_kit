@@ -1,0 +1,28 @@
+name: bangla_kit
+description: Zero-dependency Bengali & Indian formatting toolkit for Flutter — Indian currency (₹ / ৳, Lakh/Crore), Bangla digits, number-to-words, Bangla dates & deadline countdowns, and EN/বাংলা UI widgets.
+version: 0.1.0
+homepage: https://github.com/Keshab1997/bangla_kit
+repository: https://github.com/Keshab1997/bangla_kit
+issue_tracker: https://github.com/Keshab1997/bangla_kit/issues
+topics:
+  - bangla
+  - bengali
+  - india
+  - currency
+  - localization
+
+environment:
+  sdk: ^3.3.0
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
